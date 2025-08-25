@@ -171,7 +171,12 @@ BUTTON_NONE 0
 BUTTON_S2 1
 BUTTON_S3 2
 ]
-"323 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/app_device_keyboard.c
+"255 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/app_device_keyboard.c
+[e E3723 . `uc
+ENCODER_MODE_VERTICAL 0
+ENCODER_MODE_HORIZONTAL 1
+]
+"337
 [e E3434 . `uc
 DETACHED_STATE 0
 ATTACHED_STATE 1
@@ -181,19 +186,19 @@ ADR_PENDING_STATE 8
 ADDRESS_STATE 16
 CONFIGURED_STATE 32
 ]
-"336
+"350
 [e E3140 . `uc
 BUTTON_NONE 0
 BUTTON_S2 1
 BUTTON_S3 2
 ]
-"380
+"412
 [e E3678 . `uc
 ENCODER_NONE 0
 ENCODER_CW 1
 ENCODER_CCW 2
 ]
-"477
+"496
 [e E3149 . `uc
 LED_NONE 0
 LED_D1 1
@@ -273,18 +278,18 @@ ENCODER_CCW 2
 [v _USBIncrement1msInternalTimers USBIncrement1msInternalTimers `(v  1 e 1 0 ]
 "161 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26/framework/usb/src/usb_device_hid.c
 [v _USBCheckHIDRequest USBCheckHIDRequest `(v  1 e 1 0 ]
-"284 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/app_device_keyboard.c
+"295 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/app_device_keyboard.c
 [v _APP_KeyboardInit APP_KeyboardInit `(v  1 e 1 0 ]
-"314
+"328
 [v _APP_KeyboardTasks APP_KeyboardTasks `(v  1 e 1 0 ]
-"473
+"492
 [v _APP_KeyboardProcessOutputReport APP_KeyboardProcessOutputReport `(v  1 s 1 APP_KeyboardProcessOutputReport ]
 [v i2_APP_KeyboardProcessOutputReport APP_KeyboardProcessOutputReport `(v  1 s 1 i2_APP_KeyboardProcessOutputReport ]
-"485
+"504
 [v _USBHIDCBSetReportComplete USBHIDCBSetReportComplete `(v  1 s 1 USBHIDCBSetReportComplete ]
-"495
+"514
 [v _USBHIDCBSetReportHandler USBHIDCBSetReportHandler `(v  1 e 1 0 ]
-"506
+"525
 [v _USBHIDCBSetIdleRateHandler USBHIDCBSetIdleRateHandler `(v  1 e 1 0 ]
 "49 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/app_led_usb_status.c
 [v _APP_LEDUpdateUSBStatus APP_LEDUpdateUSBStatus `(v  1 e 1 0 ]
@@ -515,9 +520,13 @@ ENCODER_CCW 2
 "48 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/app_device_keyboard.c
 [v _hid_rpt01 hid_rpt01 `CS2207  1 e 63 0 ]
 [s S2392 . 6 `*.39v 1 lastINTransmission 2 0 `*.39v 1 lastOUTTransmission 2 2 `uc 1 key 1 4 `a 1 waitingForRelease 1 5 ]
-"245
+"254
 [v _keyboard keyboard `S2392  1 s 6 keyboard ]
-[s S2397 . 1 `uc 1 leftControl 1 0 :1:0 
+"255
+[v _encoderMode encoderMode `E3723  1 s 1 encoderMode ]
+"256
+[v _buttonPressed buttonPressed `a  1 s 1 buttonPressed ]
+[s S2400 . 1 `uc 1 leftControl 1 0 :1:0 
 `uc 1 leftShift 1 0 :1:1 
 `uc 1 leftAlt 1 0 :1:2 
 `uc 1 leftGUI 1 0 :1:3 
@@ -526,22 +535,22 @@ ENCODER_CCW 2
 `uc 1 rightAlt 1 0 :1:6 
 `uc 1 rightGUI 1 0 :1:7 
 ]
-"250
-[u S2406 . 1 `uc 1 value 1 0 `S2397 1 bits 1 0 ]
-[s S2409 . 8 `S2406 1 modifiers 1 0 `uc 1 . 1 1 :8:0 
+"261
+[u S2409 . 1 `uc 1 value 1 0 `S2400 1 bits 1 0 ]
+[s S2412 . 8 `S2409 1 modifiers 1 0 `uc 1 . 1 1 :8:0 
 `[6]uc 1 keys 6 2 ]
-[v _inputReport inputReport `S2409  1 s 8 inputReport ]
-[s S2413 . 1 `uc 1 numLock 1 0 :1:0 
+[v _inputReport inputReport `S2412  1 s 8 inputReport ]
+[s S2416 . 1 `uc 1 numLock 1 0 :1:0 
 `uc 1 capsLock 1 0 :1:1 
 `uc 1 scrollLock 1 0 :1:2 
 `uc 1 compose 1 0 :1:3 
 `uc 1 kana 1 0 :1:4 
 `uc 1 . 1 0 :3:5 
 ]
-"255
-[u S2420 . 1 `uc 1 value 1 0 `S2413 1 leds 1 0 ]
-[v _outputReport outputReport `VES2420  1 s 1 outputReport ]
-[s S2397 . 1 `uc 1 leftControl 1 0 :1:0 
+"266
+[u S2423 . 1 `uc 1 value 1 0 `S2416 1 leds 1 0 ]
+[v _outputReport outputReport `VES2423  1 s 1 outputReport ]
+[s S2400 . 1 `uc 1 leftControl 1 0 :1:0 
 `uc 1 leftShift 1 0 :1:1 
 `uc 1 leftAlt 1 0 :1:2 
 `uc 1 leftGUI 1 0 :1:3 
@@ -550,16 +559,16 @@ ENCODER_CCW 2
 `uc 1 rightAlt 1 0 :1:6 
 `uc 1 rightGUI 1 0 :1:7 
 ]
-"271
-[u S2406 . 1 `uc 1 value 1 0 `S2397 1 bits 1 0 ]
-[s S2409 . 8 `S2406 1 modifiers 1 0 `uc 1 . 1 1 :8:0 
+"282
+[u S2409 . 1 `uc 1 value 1 0 `S2400 1 bits 1 0 ]
+[s S2412 . 8 `S2409 1 modifiers 1 0 `uc 1 . 1 1 :8:0 
 `[6]uc 1 keys 6 2 ]
-[v _oldInputReport oldInputReport `S2409  1 e 8 0 ]
-"272
+[v _oldInputReport oldInputReport `S2412  1 e 8 0 ]
+"283
 [v _keyboardIdleRate keyboardIdleRate `i  1 e 2 0 ]
-"273
+"284
 [v _LocalSOFCount LocalSOFCount `i  1 e 2 0 ]
-"274
+"285
 [v _OldSOFCount OldSOFCount `i  1 s 2 OldSOFCount ]
 "61 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/encoder.c
 [v _encoder_table encoder_table `C[4][4]c  1 s 16 encoder_table ]
@@ -886,18 +895,18 @@ ENCODER_CCW 2
 [v BUTTON_Enable@button button `E2973  1 p 1 46 ]
 "143
 } 0
-"314 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/app_device_keyboard.c
+"328 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/app_device_keyboard.c
 [v _APP_KeyboardTasks APP_KeyboardTasks `(v  1 e 1 0 ]
 {
-"380
-[v APP_KeyboardTasks@encoderDir encoderDir `E3678  1 a 1 12 ]
-"316
-[v APP_KeyboardTasks@TimeDeltaMilliseconds TimeDeltaMilliseconds `i  1 a 2 10 ]
-"317
+"412
+[v APP_KeyboardTasks@encoderDir encoderDir `E3678  1 a 1 10 ]
+"330
+[v APP_KeyboardTasks@TimeDeltaMilliseconds TimeDeltaMilliseconds `i  1 a 2 11 ]
+"331
 [v APP_KeyboardTasks@i i `uc  1 a 1 13 ]
-"318
+"332
 [v APP_KeyboardTasks@needToSendNewReportPacket needToSendNewReportPacket `a  1 a 1 9 ]
-"471
+"490
 } 0
 "3 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\common\memset.c
 [v _memset memset `(*.39v  1 e 2 0 ]
@@ -975,10 +984,10 @@ ENCODER_CCW 2
 [v BUTTON_IsPressed@button button `E2973  1 p 1 46 ]
 "110
 } 0
-"473 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/app_device_keyboard.c
+"492 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/app_device_keyboard.c
 [v _APP_KeyboardProcessOutputReport APP_KeyboardProcessOutputReport `(v  1 s 1 APP_KeyboardProcessOutputReport ]
 {
-"483
+"502
 } 0
 "96 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26/bsp/picdem_fs_usb/leds.c
 [v _LED_On LED_On `(v  1 e 1 0 ]
@@ -1209,20 +1218,20 @@ ENCODER_CCW 2
 {
 "249
 } 0
-"495 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/app_device_keyboard.c
+"514 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/app_device_keyboard.c
 [v _USBHIDCBSetReportHandler USBHIDCBSetReportHandler `(v  1 e 1 0 ]
 {
-"501
+"520
 } 0
-"506
+"525
 [v _USBHIDCBSetIdleRateHandler USBHIDCBSetIdleRateHandler `(v  1 e 1 0 ]
 {
 [v USBHIDCBSetIdleRateHandler@reportID reportID `uc  1 p 1 wreg ]
 [v USBHIDCBSetIdleRateHandler@reportID reportID `uc  1 p 1 wreg ]
 [v USBHIDCBSetIdleRateHandler@newIdleRate newIdleRate `uc  1 p 1 0 ]
-"511
+"530
 [v USBHIDCBSetIdleRateHandler@reportID reportID `uc  1 p 1 1 ]
-"515
+"534
 } 0
 "49 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/app_led_usb_status.c
 [v _APP_LEDUpdateUSBStatus APP_LEDUpdateUSBStatus `(v  1 e 1 0 ]
@@ -1231,10 +1240,10 @@ ENCODER_CCW 2
 [v APP_LEDUpdateUSBStatus@ledCount ledCount `us  1 s 2 ledCount ]
 "98
 } 0
-"284 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/app_device_keyboard.c
+"295 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/app_device_keyboard.c
 [v _APP_KeyboardInit APP_KeyboardInit `(v  1 e 1 0 ]
 {
-"312
+"326
 } 0
 "999 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26/framework/usb/src/usb_device.c
 [v i2_USBTransferOnePacket USBTransferOnePacket `(*.39v  1 e 2 0 ]
@@ -1360,15 +1369,15 @@ ENCODER_CCW 2
 [v USBCtrlTrfInHandler@lastDTS lastDTS `uc  1 a 1 3 ]
 "2674
 } 0
-"485 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/app_device_keyboard.c
+"504 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/app_device_keyboard.c
 [v _USBHIDCBSetReportComplete USBHIDCBSetReportComplete `(v  1 s 1 USBHIDCBSetReportComplete ]
 {
-"493
+"512
 } 0
-"473
+"492
 [v i2_APP_KeyboardProcessOutputReport APP_KeyboardProcessOutputReport `(v  1 s 1 i2_APP_KeyboardProcessOutputReport ]
 {
-"483
+"502
 } 0
 "96 D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26/bsp/picdem_fs_usb/leds.c
 [v i2_LED_On LED_On `(v  1 e 1 0 ]

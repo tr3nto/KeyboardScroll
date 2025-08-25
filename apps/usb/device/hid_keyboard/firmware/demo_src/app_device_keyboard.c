@@ -241,8 +241,19 @@ typedef struct
 // USB HID key codes for arrow keys
 #define HID_KEY_UP_ARROW    0x52
 #define HID_KEY_DOWN_ARROW  0x51
+#define HID_KEY_LEFT_ARROW  0x50
+#define HID_KEY_RIGHT_ARROW 0x4F
+
+// Encoder mode system
+typedef enum
+{
+    ENCODER_MODE_VERTICAL,   // Up/Down arrows
+    ENCODER_MODE_HORIZONTAL  // Left/Right arrows
+} ENCODER_MODE;
 
 static KEYBOARD keyboard;
+static ENCODER_MODE encoderMode = ENCODER_MODE_VERTICAL;
+static bool buttonPressed = false;  // Track button state for toggle
 
 #if !defined(KEYBOARD_INPUT_REPORT_DATA_BUFFER_ADDRESS_TAG)
     #define KEYBOARD_INPUT_REPORT_DATA_BUFFER_ADDRESS_TAG
@@ -287,7 +298,6 @@ void APP_KeyboardInit(void)
     // transmission
     keyboard.lastINTransmission = 0;
     
-    keyboard.key = 4;
     keyboard.waitingForRelease = false;
 
     //Set the default idle rate to 500ms (until the host sends a SET_IDLE request to change it to a new value)
@@ -295,6 +305,10 @@ void APP_KeyboardInit(void)
     
     // Initialize the encoder
     ENCODER_Initialize();
+    
+    // Initialize mode system
+    encoderMode = ENCODER_MODE_VERTICAL;
+    buttonPressed = false;
 
     //Copy the (possibly) interrupt context SOFCounter value into a local variable.
     //Using a while() loop to do this since the SOFCounter isn't necessarily atomically
@@ -375,43 +389,48 @@ void APP_KeyboardTasks(void)
         /* Clear the INPUT report buffer.  Set to all zeros. */
         memset(&inputReport, 0, sizeof(inputReport));
         
-        // Process encoder input first
+        // Check for mode toggle button press (RB5)
+        if(BUTTON_IsPressed(BUTTON_USB_DEVICE_HID_KEYBOARD_KEY) == true)
+        {
+            if(!buttonPressed) {
+                // Button just pressed, toggle mode
+                buttonPressed = true;
+                if (encoderMode == ENCODER_MODE_VERTICAL) {
+                    encoderMode = ENCODER_MODE_HORIZONTAL;
+                } else {
+                    encoderMode = ENCODER_MODE_VERTICAL;
+                }
+            }
+        }
+        else
+        {
+            buttonPressed = false;
+        }
+        
+        // Process encoder input
         ENCODER_Task();
         ENCODER_DIRECTION encoderDir = ENCODER_GetDirection();
         
         if (encoderDir == ENCODER_CW) {
-            // Clockwise rotation -> Send down arrow
-            inputReport.keys[0] = HID_KEY_DOWN_ARROW;
+            if (encoderMode == ENCODER_MODE_VERTICAL) {
+                // Vertical mode: Clockwise rotation -> Send down arrow
+                inputReport.keys[0] = HID_KEY_DOWN_ARROW;
+            } else {
+                // Horizontal mode: Clockwise rotation -> Send right arrow
+                inputReport.keys[0] = HID_KEY_RIGHT_ARROW;
+            }
         }
         else if (encoderDir == ENCODER_CCW) {
-            // Counter-clockwise rotation -> Send up arrow
-            inputReport.keys[0] = HID_KEY_UP_ARROW;
-        }
-
-        // Only process button input if no encoder movement was detected
-        if (encoderDir == ENCODER_NONE) {
-            if(BUTTON_IsPressed(BUTTON_USB_DEVICE_HID_KEYBOARD_KEY) == true)
-            {
-                if(keyboard.waitingForRelease == false)
-                {
-                    keyboard.waitingForRelease = true;
-
-                    /* Set the only important data, the key press data. */
-                    inputReport.keys[0] = keyboard.key++;
-
-                    //In this simulated keyboard, if the last key pressed exceeds the a-z + 0-9,
-                    //then wrap back around so we send 'a' again.
-                    if(keyboard.key == 40)
-                    {
-                        keyboard.key = 4;
-                    }
-                }
-            }
-            else
-            {
-                keyboard.waitingForRelease = false;
+            if (encoderMode == ENCODER_MODE_VERTICAL) {
+                // Vertical mode: Counter-clockwise rotation -> Send up arrow
+                inputReport.keys[0] = HID_KEY_UP_ARROW;
+            } else {
+                // Horizontal mode: Counter-clockwise rotation -> Send left arrow
+                inputReport.keys[0] = HID_KEY_LEFT_ARROW;
             }
         }
+
+        // No longer sending letters - button is used for mode toggle only
 
         //Check to see if the new packet contents are somehow different from the most
         //recently sent packet contents.

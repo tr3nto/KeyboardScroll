@@ -1,7 +1,7 @@
 ### HEXMate logfile and output summary ###
 
 ### Command-line arguments ###
- C:\Users\trent\AppData\Local\Temp\xcAs11kg.\driver_tmp_3.o
+ C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_3.o
  -Odist/PICDEM_FSUSB/production\KeyboardScroll.X.production.hex
  -logfile=dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.hxl
  -addressing=1
@@ -9,21 +9,21 @@
 
 ### Memory Usage ###
  Input file ranges:
-  0h - 3h		(C:\Users\trent\AppData\Local\Temp\xcAs11kg.\driver_tmp_3.o)
-  8h - 11h		(C:\Users\trent\AppData\Local\Temp\xcAs11kg.\driver_tmp_3.o)
-  800h - 2E1Fh		(C:\Users\trent\AppData\Local\Temp\xcAs11kg.\driver_tmp_3.o)
-  200000h - 200007h		(C:\Users\trent\AppData\Local\Temp\xcAs11kg.\driver_tmp_3.o)
-  300000h - 30000Dh		(C:\Users\trent\AppData\Local\Temp\xcAs11kg.\driver_tmp_3.o)
+  0h - 3h		(C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_3.o)
+  8h - 11h		(C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_3.o)
+  800h - 2E41h		(C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_3.o)
+  200000h - 200007h		(C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_3.o)
+  300000h - 30000Dh		(C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_3.o)
  Unused ranges:
   4h - 7h
   12h - 7FFh
-  2E20h - 1FFFFFh
+  2E42h - 1FFFFFh
   200008h - 2FFFFFh
 
 ### Hex Memory Map ###
  Legend:
   -- = Unused memory
-  H1 = Input file             (C:\Users\trent\AppData\Local\Temp\xcAs11kg.\driver_tmp_3.o)
+  H1 = Input file             (C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_3.o)
 ----------------------------------------------------------
          | 00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F
 ----------------------------------------------------------
@@ -640,6 +640,9 @@
 00002DF0 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
 00002E00 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
 00002E10 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+00002E20 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+00002E30 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+00002E40 | H1 H1 -- -- -- -- -- -- -- -- -- -- -- -- -- --
 ----------------------------------------------------------
 00200000 | H1 H1 H1 H1 H1 H1 H1 H1 -- -- -- -- -- -- -- --
 ----------------------------------------------------------

@@ -6359,8 +6359,16 @@ typedef struct
     unsigned char key;
     _Bool waitingForRelease;
 } KEYBOARD;
-# 245 "../demo_src/app_device_keyboard.c"
+# 248 "../demo_src/app_device_keyboard.c"
+typedef enum
+{
+    ENCODER_MODE_VERTICAL,
+    ENCODER_MODE_HORIZONTAL
+} ENCODER_MODE;
+
 static KEYBOARD keyboard;
+static ENCODER_MODE encoderMode = ENCODER_MODE_VERTICAL;
+static _Bool buttonPressed = 0;
 
 
 
@@ -6390,14 +6398,13 @@ KEYBOARD_INPUT_REPORT oldInputReport;
 signed int keyboardIdleRate;
 signed int LocalSOFCount;
 static signed int OldSOFCount;
-# 284 "../demo_src/app_device_keyboard.c"
+# 295 "../demo_src/app_device_keyboard.c"
 void APP_KeyboardInit(void)
 {
 
 
     keyboard.lastINTransmission = 0;
 
-    keyboard.key = 4;
     keyboard.waitingForRelease = 0;
 
 
@@ -6405,6 +6412,10 @@ void APP_KeyboardInit(void)
 
 
     ENCODER_Initialize();
+
+
+    encoderMode = ENCODER_MODE_VERTICAL;
+    buttonPressed = 0;
 
 
 
@@ -6486,42 +6497,47 @@ void APP_KeyboardTasks(void)
         memset(&inputReport, 0, sizeof(inputReport));
 
 
+        if(BUTTON_IsPressed(BUTTON_S2) == 1)
+        {
+            if(!buttonPressed) {
+
+                buttonPressed = 1;
+                if (encoderMode == ENCODER_MODE_VERTICAL) {
+                    encoderMode = ENCODER_MODE_HORIZONTAL;
+                } else {
+                    encoderMode = ENCODER_MODE_VERTICAL;
+                }
+            }
+        }
+        else
+        {
+            buttonPressed = 0;
+        }
+
+
         ENCODER_Task();
         ENCODER_DIRECTION encoderDir = ENCODER_GetDirection();
 
         if (encoderDir == ENCODER_CW) {
+            if (encoderMode == ENCODER_MODE_VERTICAL) {
 
-            inputReport.keys[0] = 0x51;
+                inputReport.keys[0] = 0x51;
+            } else {
+
+                inputReport.keys[0] = 0x4F;
+            }
         }
         else if (encoderDir == ENCODER_CCW) {
+            if (encoderMode == ENCODER_MODE_VERTICAL) {
 
-            inputReport.keys[0] = 0x52;
-        }
+                inputReport.keys[0] = 0x52;
+            } else {
 
-
-        if (encoderDir == ENCODER_NONE) {
-            if(BUTTON_IsPressed(BUTTON_S2) == 1)
-            {
-                if(keyboard.waitingForRelease == 0)
-                {
-                    keyboard.waitingForRelease = 1;
-
-
-                    inputReport.keys[0] = keyboard.key++;
-
-
-
-                    if(keyboard.key == 40)
-                    {
-                        keyboard.key = 4;
-                    }
-                }
-            }
-            else
-            {
-                keyboard.waitingForRelease = 0;
+                inputReport.keys[0] = 0x50;
             }
         }
+
+
 
 
 
@@ -6562,7 +6578,7 @@ void APP_KeyboardTasks(void)
         }
 
     }
-# 463 "../demo_src/app_device_keyboard.c"
+# 482 "../demo_src/app_device_keyboard.c"
     if(((keyboard.lastOUTTransmission != 0x0000) && ((*(volatile uint8_t*)keyboard.lastOUTTransmission & 0x80) != 0x00)) == 0)
     {
         APP_KeyboardProcessOutputReport();
