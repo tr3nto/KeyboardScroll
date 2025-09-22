@@ -77,7 +77,7 @@ intcode CODE 0 8 8 6 1 2
 smallconst SMALLCONST 0 800 800 E4 1 2
 bssCOMRAM COMRAM 1 33 33 2C 1 1
 config CONFIG 4 300000 300000 E 1 1
-$C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
+$C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
 idloc IDLOC 5 200000 200000 8 1 1
 init CODE 0 E E 4 1 2
 reset_vec CODE 0 0 0 4 1 2
@@ -127,7 +127,7 @@ MEDIUMCONST 2E42-7FFF 1
 # All other numeric values are in decimal.
 %LINETAB
 $dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
-8 intcode CODE >7871:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
+8 intcode CODE >7871:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
 8 intcode CODE >112:D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware\KeyboardScroll.X\system.c
 1BA6 text54 CODE >1775:D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26/framework/usb/src/usb_device.c
 1BA6 text54 CODE >1781:D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26/framework/usb/src/usb_device.c
@@ -1182,28 +1182,28 @@ EA4 text6 CODE >490:D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v201
 2E24 text0 CODE >42:D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/main.c
 2E28 text0 CODE >43:D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/main.c
 2E2C text0 CODE >65:D:\OneDrive\Documents\Microchip\Projects\KeyboardScroll\v2018_11_26\apps\usb\device\hid_keyboard\firmware/demo_src/main.c
-2D7C cinit CODE >4064:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D7C cinit CODE >4066:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D7C cinit CODE >4069:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D7C cinit CODE >4196:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D80 cinit CODE >4197:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D82 cinit CODE >4198:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D82 cinit CODE >4199:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D84 cinit CODE >4200:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D86 cinit CODE >4201:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D88 cinit CODE >4204:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D8C cinit CODE >4205:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D8E cinit CODE >4206:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D8E cinit CODE >4207:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D90 cinit CODE >4208:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D92 cinit CODE >4209:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D94 cinit CODE >4215:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D94 cinit CODE >4217:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D96 cinit CODE >4218:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D98 cinit CODE >4220:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D9A cinit CODE >4221:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D9C cinit CODE >4222:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
-2D9E cinit CODE >4223:C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_1.s
+2D7C cinit CODE >4064:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D7C cinit CODE >4066:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D7C cinit CODE >4069:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D7C cinit CODE >4196:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D80 cinit CODE >4197:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D82 cinit CODE >4198:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D82 cinit CODE >4199:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D84 cinit CODE >4200:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D86 cinit CODE >4201:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D88 cinit CODE >4204:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D8C cinit CODE >4205:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D8E cinit CODE >4206:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D8E cinit CODE >4207:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D90 cinit CODE >4208:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D92 cinit CODE >4209:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D94 cinit CODE >4215:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D94 cinit CODE >4217:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D96 cinit CODE >4218:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D98 cinit CODE >4220:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D9A cinit CODE >4221:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D9C cinit CODE >4222:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
+2D9E cinit CODE >4223:C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_1.s
 # %SYMTAB Section
 # An enumeration of all symbols in the program.
 # The beginning of the section is indicated by %SYMTAB.
@@ -1240,13 +1240,13 @@ _UEIE F6B 0 ABS 0 - dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 _UEIR F6A 0 ABS 0 - dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 _UEP0 F70 0 ABS 0 - dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 _UEP1 F71 0 ABS 0 - dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
-___sp 0 0 STACK 2 stack C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
+___sp 0 0 STACK 2 stack C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
 _main 2E1E 0 CODE 0 text0 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 _pDst 7A 0 BANK0 1 bssBANK0 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 btemp 5F 0 COMRAM 1 temp dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
-___stack_hi 0 0 STACK 2 stack C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
-___stack_lo 0 0 STACK 2 stack C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
-start E 0 CODE 0 init C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
+___stack_hi 0 0 STACK 2 stack C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
+___stack_lo 0 0 STACK 2 stack C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
+start E 0 CODE 0 init C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
 __end_of_USBCheckHIDRequest 137C 0 CODE 0 text37 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 _USBTransferOnePacket 172E 0 CODE 0 text8 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 _active_protocol 85 0 BANK0 1 bssBANK0 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
@@ -1269,11 +1269,11 @@ ttemp6 63 0 COMRAM 1 temp dist/PICDEM_FSUSB/production\KeyboardScroll.X.producti
 ttemp7 67 0 COMRAM 1 temp dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 __end_of_LED_Enable 278C 0 CODE 0 text4 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 ENCODER_Task@direction 2F 0 COMRAM 1 cstackCOMRAM dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
-__accesstop 60 0 ABS 0 - C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
-intlevel0 0 0 CODE 0 text C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
-intlevel1 0 0 CODE 0 text C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
-intlevel2 0 0 CODE 0 text C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
-intlevel3 0 0 CODE 0 text C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
+__accesstop 60 0 ABS 0 - C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
+intlevel0 0 0 CODE 0 text C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
+intlevel1 0 0 CODE 0 text C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
+intlevel2 0 0 CODE 0 text C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
+intlevel3 0 0 CODE 0 text C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
 __LbssCOMRAM 0 0 ABS 0 bssCOMRAM dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 i2LED_On@led 3 0 COMRAM 1 cstackCOMRAM dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 i2_LED_On 28B2 0 CODE 0 text52 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
@@ -1292,8 +1292,8 @@ USBDeviceInit@i 89 0 BANK0 1 cstackBANK0 dist/PICDEM_FSUSB/production\KeyboardSc
 _APP_KeyboardInit 2654 0 CODE 0 text41 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 _idle_rate 86 0 BANK0 1 bssBANK0 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 _buttonPressed 7F 0 BANK0 1 bssBANK0 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
-___inthi_sp 0 0 STACK 2 stack C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
-___intlo_sp 0 0 STACK 2 stack C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
+___inthi_sp 0 0 STACK 2 stack C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
+___intlo_sp 0 0 STACK 2 stack C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
 __end_of_USBCtrlEPServiceComplete 15FC 0 CODE 0 text25 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 __Hintcode_body 0 0 ABS 0 intcode_body dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 BUTTON_IsPressed@button 2F 0 COMRAM 1 cstackCOMRAM dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
@@ -1351,7 +1351,7 @@ __end_of_USBCtrlTrfTxService 1CB6 0 CODE 0 text54 dist/PICDEM_FSUSB/production\K
 _USBStallHandler 2976 0 CODE 0 text20 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 _encoderMode 80 0 BANK0 1 bssBANK0 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 _keyboardIdleRate 76 0 BANK0 1 bssBANK0 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
-isa$xinst 0 0 ABS 0 - C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
+isa$xinst 0 0 ABS 0 - C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
 __end_of_USBEnableEndpoint 2B1E 0 CODE 0 text43 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 APP_KeyboardTasks@encoderDir 91 0 BANK0 1 cstackBANK0 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 _UIEbits F69 0 ABS 0 - dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
@@ -1632,20 +1632,20 @@ __Lsivt_lo 18 0 CODE 0 sivt_lo dist/PICDEM_FSUSB/production\KeyboardScroll.X.pro
 _RemoteWakeup 58 0 COMRAM 1 bssCOMRAM dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 __Lfarbss 0 0 FARRAM 0 farbss dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 _LED_Off 27EE 0 CODE 0 text14 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
-___inthi_stack_hi 0 0 STACK 2 stack C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
-___inthi_stack_lo 0 0 STACK 2 stack C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
+___inthi_stack_hi 0 0 STACK 2 stack C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
+___inthi_stack_lo 0 0 STACK 2 stack C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
 i2USBDeviceInit@i 9 0 COMRAM 1 cstackCOMRAM dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 __end_of_USBDeviceAttach 2BEC 0 CODE 0 text2 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 __end_of_USBDeviceTasks 10BA 0 CODE 0 text16 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 _ep_data_out 49 0 COMRAM 1 bssCOMRAM dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 __Lfardata 0 0 FARRAM 0 fardata dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
-isa$std 1 0 ABS 0 - C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
+isa$std 1 0 ABS 0 - C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
 LED_Enable@led 2F 0 COMRAM 1 cstackCOMRAM dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 i2_USBDeviceInit 1A94 0 CODE 0 text17 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 _USBHIDCBSetReportComplete 2E38 0 CODE 0 text50 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 USBEnableEndpoint@p C 0 COMRAM 1 cstackCOMRAM dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
-stackhi 0 0 ABS 0 - C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
-stacklo 0 0 ABS 0 - C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
+stackhi 0 0 ABS 0 - C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
+stacklo 0 0 ABS 0 - C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
 __end_of_USBConfigureEndpoint 24F8 0 CODE 0 text44 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 _USBCtrlEPAllowDataStage 23A6 0 CODE 0 text26 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 __Lintcode 8 0 CODE 0 intcode dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
@@ -1746,7 +1746,7 @@ __Ltext52 0 0 ABS 0 text52 dist/PICDEM_FSUSB/production\KeyboardScroll.X.product
 __Ltext53 0 0 ABS 0 text53 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 __Ltext54 0 0 ABS 0 text54 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 __end_of_USBCtrlTrfInHandler 172E 0 CODE 0 text49 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
-__ramtop 800 0 RAM 0 ramtop C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
+__ramtop 800 0 RAM 0 ramtop C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
 __end_of_APP_LEDUpdateUSBStatus 1EAC 0 CODE 0 text40 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 i2_LED_Off 2914 0 CODE 0 text53 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 _USBCtrlEPServiceComplete 14BE 0 CODE 0 text25 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
@@ -1761,11 +1761,11 @@ _pBDTEntryEP0OutCurrent 4F 0 COMRAM 1 bssCOMRAM dist/PICDEM_FSUSB/production\Key
 USBTransferOnePacket@data 2E 0 COMRAM 1 cstackCOMRAM dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 __Lreset_vec 0 0 CODE 0 reset_vec dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 _pBDTEntryOut 43 0 COMRAM 1 bssCOMRAM dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
-___heap_hi 0 0 ABS 0 - C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
-___heap_lo 0 0 ABS 0 - C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
+___heap_hi 0 0 ABS 0 - C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
+___heap_lo 0 0 ABS 0 - C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
 ___param_bank 0 0 ABS 0 - dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
-___intlo_stack_hi 0 0 STACK 2 stack C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
-___intlo_stack_lo 0 0 STACK 2 stack C:\Users\trent\AppData\Local\Temp\xcAs6fg.\driver_tmp_9.o
+___intlo_stack_hi 0 0 STACK 2 stack C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
+___intlo_stack_lo 0 0 STACK 2 stack C:\Users\trent\AppData\Local\Temp\xcAs14e0.\driver_tmp_9.o
 _USBStdSetCfgHandler 2088 0 CODE 0 text28 dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 __Hbigdata 0 0 BIGRAM 1 bigdata dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
 __end_of__initialization 2D94 0 CODE 0 cinit dist/PICDEM_FSUSB/production\KeyboardScroll.X.production.o
